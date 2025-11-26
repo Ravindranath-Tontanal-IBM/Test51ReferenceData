@@ -1,0 +1,29 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice.logger,FlowLogger,196,0,10,0,52,0,27,0,22,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice.resources,GeneralResourceBundle,57,0,2,0,8,0,4,0,3,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice.resources,FlowLoggerFacilitiesBundle,71,0,2,0,9,0,4,0,3,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice.utils,ServiceUtil,14462,226,2155,22,3102,51,1251,17,166,12
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice.utils,ServiceUtil.new InterfaceFilter() {...},25,0,4,0,7,0,5,0,3,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice.utils,StoreValidationUtil,309,0,40,0,61,0,29,0,9,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice.utils,BlocklyUtil,3463,0,376,0,755,0,215,0,27,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice.utils,ConnectorOperation,17,0,0,0,7,0,5,0,5,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice.utils,UTFlowServiceExceptionBundle,113,0,0,0,3,0,3,0,3,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice.utils,BlocklyUtil.new FlowService() {...},19,0,0,0,7,0,7,0,7,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice,PackageServiceRuntimeMapping.Integrations,17,0,0,0,7,0,5,0,5,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice,UTApplicationNode,12,0,0,0,3,0,2,0,2,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice,VersionControl,333,0,12,0,88,0,10,0,4,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice,UTFlowservice.new FlowMapInvoke() {...},36,0,2,0,6,0,3,0,2,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice,UTFlowServiceResolver,1377,0,208,0,298,0,121,0,17,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice,UTFlowservice.new FlowInvoke() {...},24,0,0,0,3,0,2,0,2,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice,Misc,43,0,2,0,11,0,3,0,2,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice,CustomUTIDataMap.CustomIDataMapEntry,11,0,0,0,3,0,1,0,1,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice,FlowServicesDebugging,693,0,35,0,142,0,29,0,9,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice,PackageServiceRuntimeMapping.RuntimeInfo,24,0,0,0,10,0,7,0,7,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice,PackageServiceRuntimeMapping.PackageServicesInfo,31,0,0,0,13,0,9,0,9,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice,BlocklyToFlowService,713,0,42,0,131,0,29,0,8,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice,PackageServiceRuntimeMapping,10,0,0,0,4,0,3,0,3,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice,UTFlowServiceFactory,26,0,2,0,8,0,6,0,5,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice,FlowServices,13375,0,1410,0,2984,0,835,0,130,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice,FlowServiceConstants,3,0,0,0,1,0,1,0,1,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice,UTFlowservice,3550,0,531,0,831,0,337,0,58,0
+is-unifiedtooling-unified-tooling,com.softwareag.flowservice,CustomUTIDataMap,448,0,70,0,92,0,50,0,15,0
